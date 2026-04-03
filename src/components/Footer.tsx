@@ -13,6 +13,7 @@ export default function Footer() {
         <div className="footer-right">
           <p>© {new Date().getFullYear()} SASH Foundation. All rights reserved.</p>
           <p>Formerly Bryce &amp; Mary Stevenson Foundation &amp; Anne Stevenson Fund</p>
+          <p>SASH Foundation is a registered 501(c)3 nonprofit organization.</p>
         </div>
       </div>
     </footer>

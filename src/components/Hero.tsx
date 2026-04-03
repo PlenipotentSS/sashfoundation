@@ -36,7 +36,7 @@ export default function Hero() {
           <div className="hero-logo-wrap">
             <div className="hero-logo-ring" aria-hidden="true" />
             <div className="hero-logo-ring-2" aria-hidden="true" />
-            <img src="/sash_foundation_logo.png" alt="SASH Foundation" className="hero-logo-img" />
+            <img src="/logo.png" alt="SASH Foundation" className="hero-logo-img" />
             <div className="float-tag float-tag-1" style={{ color: '#2B6E9C' }}>
               <span className="dot" style={{ background: '#4D9FCC' }} />
               Education &amp; Youth
