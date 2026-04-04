@@ -12,7 +12,7 @@ export default function About() {
           <span className="section-label section-label--green">Our Story</span>
           <h2>A Generational Commitment to Community</h2>
           <p>
-            SASH Foundation — formerly known as the <strong>Bryce &amp; Mary Stevenson
+            SASH Foundation — formerly known as the <strong>Bruce &amp; Mary Stevenson
             Foundation</strong> and the <strong>Anne Stevenson Fund</strong> — was established
             to support and improve communities across the Pacific Northwest. Over the years,
             that mission has deepened and grown, carried forward by each new generation of the
