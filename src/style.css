@@ -593,24 +593,31 @@ section {
   background: var(--warm-white);
 }
 
-.contact-grid {
-  display: grid;
-  grid-template-columns: 5fr 7fr;
-  gap: 5rem;
-  align-items: start;
+.contact-centered {
+  max-width: 640px;
+  margin-inline: auto;
+  text-align: center;
 }
 
-.contact-info h2 {
+.contact-centered h2 {
   font-size: clamp(1.8rem, 3vw, 2.6rem);
   color: var(--forest);
   margin-bottom: 1.25rem;
 }
 
-.contact-info p {
+.contact-centered p {
   color: var(--mid-gray);
   font-size: 1rem;
   line-height: 1.8;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-centered .schedule-btn {
+  margin-inline: auto;
+}
+
+.contact-centered .contact-note {
+  justify-content: center;
 }
 
 .schedule-btn {
@@ -645,119 +652,6 @@ section {
   gap: 6px;
 }
 
-.contact-form {
-  background: white;
-  border-radius: var(--radius-lg);
-  padding: 2.5rem;
-  box-shadow: var(--shadow-card);
-}
-
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-
-.form-group {
-  margin-bottom: 1.25rem;
-}
-
-.form-group label {
-  display: block;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--forest);
-  margin-bottom: 0.45rem;
-}
-
-.form-group input,
-.form-group select,
-.form-group textarea {
-  width: 100%;
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  color: var(--charcoal);
-  background: var(--cream);
-  border: 1.5px solid var(--light-gray);
-  border-radius: var(--radius-sm);
-  padding: 12px 16px;
-  outline: none;
-  transition: border-color var(--transition), box-shadow var(--transition);
-  appearance: none;
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-  border-color: var(--sage);
-  box-shadow: 0 0 0 3px rgba(61, 122, 94, 0.12);
-}
-
-.form-group textarea {
-  resize: vertical;
-  min-height: 120px;
-}
-
-.form-group select {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236B7280'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 12px center;
-  background-size: 18px;
-  padding-right: 40px;
-}
-
-.form-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 0.5rem;
-}
-
-.form-disclaimer {
-  font-size: 0.8rem;
-  color: var(--mid-gray);
-}
-
-.form-submit {
-  background: var(--forest);
-  color: var(--cream);
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  font-weight: 600;
-  padding: 13px 28px;
-  border: none;
-  border-radius: var(--radius-pill);
-  cursor: pointer;
-  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
-  box-shadow: 0 4px 16px rgba(30, 64, 53, 0.25);
-}
-
-.form-submit:hover {
-  background: var(--sage);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 28px rgba(61, 122, 94, 0.3);
-}
-
-.form-submit:active {
-  transform: translateY(0);
-}
-
-.toast {
-  display: none;
-  align-items: center;
-  gap: 10px;
-  background: #D4EDE0;
-  color: var(--forest);
-  border-radius: var(--radius-sm);
-  padding: 14px 18px;
-  font-size: 0.9rem;
-  font-weight: 500;
-  margin-top: 1rem;
-}
-
-.toast.visible { display: flex; }
 
 /* ── FOOTER ─────────────────────────────────────────────── */
 
@@ -847,8 +741,6 @@ footer {
   .hero-visual         { display: none; }
   .about-grid          { grid-template-columns: 1fr; gap: 3rem; }
   .why-values          { grid-template-columns: 1fr 1fr; }
-  .contact-grid        { grid-template-columns: 1fr; gap: 3rem; }
-  .form-row            { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 640px) {
