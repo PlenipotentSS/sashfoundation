@@ -15,3 +15,4 @@ Before any work, including reading code to plan or answer a question, run `git f
 The footer shows `major.minor.N`. `major.minor` comes from `package.json`; `N` is the number of changes on `main`
 (`scripts/version.sh`), so every merge, revert or direct push raises it by itself. Never bump `N` by hand. For a bigger
 step, change `major.minor` in `package.json`. The deploy passes it to the build as `VITE_APP_VERSION`; local builds show `dev`.
+The "Version goes up" check (`.github/workflows/version.yml`) fails a PR or push that would not raise it.
