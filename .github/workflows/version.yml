@@ -1,0 +1,33 @@
+name: Version goes up
+
+# Fails when a change would not raise the version shown in the footer (scripts/version.sh),
+# such as a lowered major.minor or a force-push that drops history.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    name: Version goes up
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # scripts/version.sh counts the history
+
+      # A PR is checked out as its merge into main, so the first parent is main as it is now.
+      - name: Compare with main before this change
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then
+            BEFORE=$(git rev-parse HEAD^1)
+          else
+            git cat-file -e "$BEFORE^{commit}" 2>/dev/null || git fetch --quiet origin "$BEFORE"
+          fi
+          scripts/check-version.sh "$BEFORE"
